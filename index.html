@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Practica 4 - Formulario</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double+Ink:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="estilo.css" />
+  </head>
+  <body>
+    <div class="contenedor">
+      <h1>Eduardo Enrique Balsimelli Marino</h1>
+      <h2>Formulario Responsivo</h2>
+
+      <form>
+        <table>
+          <tr>
+            <td>Ingrese su nombre completo:</td>
+            <td><input type="text" name="nombrecompleto" /></td>
+          </tr>
+          <tr>
+            <td>Ingrese sus apellidos:</td>
+            <td><input type="text" name="apellidos" /></td>
+          </tr>
+          <tr>
+            <td>Ingrese su correo elec.</td>
+            <td><input type="email" name="correo" /></td>
+          </tr>
+          <tr>
+            <td>Ingresa una contraseña:</td>
+            <td><input type="password" name="contrasena" maxlength="8" /></td>
+          </tr>
+          <tr>
+            <td>Ingresa tu carrera:</td>
+            <td>
+              <select name="carrera">
+                <option value="" disabled selected>
+                  -- Seleccione una carrera --
+                </option>
+                <option value="" disabled>-----Licenciaturas</option>
+                <option value="la">Lic. en Administración</option>
+                <option value="cp">Contador Público</option>
+                <option value="" disabled>-----Ingenierías</option>
+                <option value="arq">Arquitectura</option>
+                <option value="isc">Ing. Sistemas</option>
+                <option value="ige">Ing. Gestión</option>
+                <option value="ibq">Ing. Bioquímica</option>
+                <option value="iem">Ing. Electromecánica</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td>Ingresa tu genero:</td>
+            <td>
+              <input type="radio" name="genero" value="masculino" /> MASCULINO
+              <input type="radio" name="genero" value="femenino" /> FEMENINO
+            </td>
+          </tr>
+          <tr>
+            <td>Cursos tomados:</td>
+            <td>
+              <input type="checkbox" name="curso" value="css" /> CSS
+              <input type="checkbox" name="curso" value="php" /> PHP
+              <input type="checkbox" name="curso" value="c++" /> C++
+            </td>
+          </tr>
+          <tr>
+            <td>Algún comentario:</td>
+            <td><textarea name="comentario" rows="5"></textarea></td>
+          </tr>
+        </table>
+
+        <input type="submit" value="Enviar Datos" />
+      </form>
+    </div>
+  </body>
+</html>

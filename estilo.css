@@ -1,0 +1,112 @@
+/* =========================================
+   1. ESTILOS BASE (Laptop / Pantallas Grandes)
+   ========================================= */
+body {
+    background-color: bisque;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Creamos una "tarjeta" blanca para centrar tu formulario */
+.contenedor {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+h1, h2 {
+    font-family: 'Bitcount Grid Double Ink', sans-serif;
+    color: green;
+    font-size: 30px;
+    margin-top: 0;
+}
+
+table {
+    width: 100%; /* Obliga a la tabla a ocupar el ancho de la tarjeta */
+    border-radius: 10px;
+    border: 2px solid red;
+    border-collapse: collapse; 
+    margin-top: 20px;
+}
+
+td {
+    font-family: cursive;
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee; /* Línea separadora suave */
+}
+
+/* Estilo general para TODAS las cajas de texto */
+input[type='text'], input[type='password'], input[type='email'], select, textarea {
+    width: 100%; /* Que crezcan hasta donde el celular los deje */
+    box-sizing: border-box; /* Evita que el relleno rompa la pantalla */
+    border: 2px solid orange;
+    border-radius: 10px;
+    color: red;
+    padding: 10px;
+    font-size: 16px;
+}
+
+input[type='text'] {
+    font-family: 'Bitcount Grid Double Ink', sans-serif;
+}
+
+input[type=submit] {
+    background-color: rgb(163, 172, 91);
+    font-size: 25px;
+    font-family: 'impact', sans-serif;
+    color: white;
+    border: 2px solid red;
+    border-radius: 20px;
+    padding: 10px 30px;
+    margin-top: 20px;
+    cursor: pointer;
+    width: 100%;
+    max-width: 300px;
+}
+
+/* =========================================
+   2. CELULAR HORIZONTAL (Tablets y celulares acostados)
+   ========================================= */
+@media (max-width: 800px) {
+    h1 { font-size: 24px; }
+    h2 { font-size: 20px; }
+}
+
+/* =========================================
+   3. CELULAR VERTICAL
+   ========================================= */
+@media (max-width: 480px) {
+    .contenedor {
+        padding: 15px;
+    }
+    
+    /* Esta línea rompe las columnas y apila todo de arriba hacia abajo */
+    table, tbody, tr, td {
+        display: block; 
+        width: 100%;
+    }
+
+    td {
+        border: none;
+        padding: 10px 0;
+    }
+
+    /* Estiliza la pregunta (primer celda) */
+    td:nth-child(odd) {
+        font-weight: bold;
+        padding-bottom: 5px;
+    }
+    
+    /* Estiliza la caja de respuesta (segunda celda) */
+    td:nth-child(even) {
+        padding-top: 0;
+        border-bottom: 2px solid #eee;
+        margin-bottom: 15px;
+    }
+}
